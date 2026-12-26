@@ -56,7 +56,7 @@ A retail company wants to understand how demographics, product categories, disco
 ## Repository Structure
 
 ```text
-customer_behavour_analysis/
+customer-shopping-behavior-analysis/
 ├── Customer_Shopping_behaviour_analysis.ipynb   # Python cleaning, EDA & PostgreSQL load
 ├── customer_behaiour.sql                        # 10 PostgreSQL business queries
 ├── customer_behaviour.pbix                      # Interactive Power BI dashboard
@@ -99,4 +99,4 @@ customer_behavour_analysis/
 
 ## Author
 
-**Roshan Budha** — [LinkedIn](https://linkedin.com) | [GitHub](https://github.com/roshan019) | `budharoshn@gmail.com`
+**Roshan Budha** — [LinkedIn](https://www.linkedin.com/in/roshan-budha-tkp/) | [GitHub](https://github.com/roshan019) | `budharoshn@gmail.com`
